@@ -13,7 +13,10 @@
     "Website": "https://your-plugin-website.com",
     "DisabledByDefault": false,
     "IncludesAssetPack": false,
-    "Dependencies": {},
+    "Dependencies": {
+        "Hytale:EntityModule": "*",
+        "Hytale:NPCPlugin": "*"
+    },
     "OptionalDependencies": {},
     "ServerVersion": "*",
     "Main": "dev.hytalemodding.ExamplePlugin"

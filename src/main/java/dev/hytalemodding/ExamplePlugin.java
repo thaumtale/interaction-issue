@@ -1,10 +1,12 @@
 package dev.hytalemodding;
 
 import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
+import com.hypixel.hytale.server.core.modules.interaction.interaction.config.Interaction;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
 import dev.hytalemodding.commands.ExampleCommand;
 import dev.hytalemodding.events.ExampleEvent;
+import dev.hytalemodding.interactions.InteractionExample;
 
 import javax.annotation.Nonnull;
 
@@ -18,5 +20,6 @@ public class ExamplePlugin extends JavaPlugin {
     protected void setup() {
         this.getCommandRegistry().registerCommand(new ExampleCommand("example", "An example command"));
         this.getEventRegistry().registerGlobal(PlayerReadyEvent.class, ExampleEvent::onPlayerReady);
+		this.getCodecRegistry(Interaction.CODEC).register("ExampleInteraction", InteractionExample.class, InteractionExample.CODEC);
     }
 }

@@ -1,0 +1,27 @@
+{
+  "TranslationProperties": {
+    "Name": "My Example Item"
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Repair_Kit_Iron.png",
+  "ItemLevel": 1,
+  "PlayerAnimationsId": "Item",
+  "Model": "Items/Tools/Repair_Kit/Repair_Kit_Iron.blockymodel",
+  "Texture": "Items/Tools/Repair_Kit/Repair_Kit_Iron_Texture.png",
+  "Tags": {
+    "Type": [
+      "Tool"
+    ]
+  },
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "ExampleInteraction"
+        }
+      ]
+    }
+  },
+  "Quality": "Common",
+  "MaxStack": 1,
+  "ItemSoundSetId": "ISS_Weapons_Wood"
+}
